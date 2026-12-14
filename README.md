@@ -54,6 +54,14 @@ pnpm dev
 
 ![日常病程记录中的 AI 续写建议](docs/screenshots/ai-assisted-writing.png)
 
+### 病案首页实时质控
+
+![病案首页与右侧实时质控结果](docs/screenshots/realtime-quality-control.png)
+
+### 保留格式的复制粘贴
+
+![从 Word 或 WPS 文档复制带格式的文字到病历编辑器](docs/screenshots/formatted-paste.png)
+
 工作台源码按 [MIT 许可证](LICENSE) 开源。
 
 ## 联系作者

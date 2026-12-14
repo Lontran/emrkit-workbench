@@ -54,6 +54,14 @@ With a licensed component package that includes the `emreditor/assessment-demo` 
 
 ![Suggested continuation of a daily progress note](docs/screenshots/ai-assisted-writing.png)
 
+### Real-time quality checks on the inpatient record summary
+
+![Inpatient record summary with real-time quality check results in the right pane](docs/screenshots/realtime-quality-control.png)
+
+### Copy and paste with formatting
+
+![Formatted text copied from a Word or WPS document into the medical record editor](docs/screenshots/formatted-paste.png)
+
 The workbench source is available under the [MIT License](LICENSE).
 
 ## Contact the author
