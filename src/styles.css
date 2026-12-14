@@ -1,0 +1,102 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+.workbench {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  font: 13px/1.5 system-ui, "Microsoft YaHei", sans-serif;
+  color: #172437;
+  background: #f2f5f9;
+}
+
+.workbench-bar {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 18px;
+  padding: 8px 14px;
+  overflow-x: auto;
+  color: #172437;
+  background: #fff;
+  border-bottom: 1px solid #dbe4ef;
+  white-space: nowrap;
+}
+
+.workbench-bar strong {
+  color: #164f9b;
+  letter-spacing: .02em;
+  font-size: 15px;
+}
+
+.controls {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 5px;
+}
+
+.controls button {
+  padding: 3px 8px;
+  border: 1px solid #ced8e5;
+  border-radius: 5px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #eef4fc;
+}
+
+.controls button:focus-visible {
+  outline: 2px solid #1d63bc;
+  outline-offset: 1px;
+}
+
+.controls button[aria-pressed="true"] {
+  color: #fff;
+  background: #1d63bc;
+  border-color: #1d63bc;
+}
+
+.role-controls button[aria-pressed="true"] {
+  background: #1c694d;
+  border-color: #1c694d;
+}
+
+.view-controls {
+  gap: 10px;
+  margin-inline-start: auto;
+}
+
+.view-controls label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.view-controls span {
+  color: #526375;
+}
+
+.editor-layout {
+  flex: 1;
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.record-tree {
+  flex: 0 0 auto;
+  min-height: 0;
+}
+
+.startup {
+  padding: 12px 18px;
+  font: 14px/1.5 system-ui, sans-serif;
+}

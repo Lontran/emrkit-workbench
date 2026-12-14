@@ -1,0 +1,12 @@
+.local/
+*.tgz
+*.map
+*.pem
+*.key
+.env*
+dist/
+node_modules/
+pnpm-lock.yaml
+institution-license.json
+playwright-report/
+test-results/
