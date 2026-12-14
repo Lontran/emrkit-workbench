@@ -1,6 +1,10 @@
 # EMRKit Workbench
 
+简体中文 · [English](README.en.md)
+
 基于 emreditor 的电子病历演示工作台。可以体验病历书写、结构化字段、表格、文档大纲、模板设计、角色审阅和模拟质控。演示患者和病历内容均为虚构，编辑结果保存在当前浏览器。
+
+[访问 EMRKit 官网](https://emrkit.pages.dev/)了解编辑器功能和产品界面。要动手体验病历书写，请按下文在本地启动工作台。
 
 ## 本地运行
 
@@ -36,4 +40,23 @@ pnpm dev
 
 使用带有 emreditor/assessment-demo 扩展入口的授权组件包时，在正文定位光标，点击「插入 → 评估表」。可选择并填写导管脱落危险评估表或 VTE 风险评估表。表单带入当前演示患者的信息，随病历保存在本地。
 
+## 产品界面截图
+
+### 结构化评估表
+
+![导管脱落危险评估表与表单设计界面](docs/screenshots/assessment-form.png)
+
+### 体温单
+
+![体温单的生命体征曲线与记录窗口](docs/screenshots/temperature-chart.png)
+
+### AI 辅助病历书写
+
+![日常病程记录中的 AI 续写建议](docs/screenshots/ai-assisted-writing.png)
+
 工作台源码按 [MIT 许可证](LICENSE) 开源。
+
+## 联系作者
+
+- 邮箱 [netwyd@qq.com](mailto:netwyd@qq.com)
+- 微信号 `netwyd`，添加时请备注「联系病历编辑器」。
